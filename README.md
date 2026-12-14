@@ -1,8 +1,8 @@
 # Breast Cancer Diagnostic Data — Cleaning & Visualization
 
 A data cleaning, exploratory analysis, and visualization project built on a
-real, publicly available clinical dataset. This is a first-year AIML /
-data-analysis portfolio project focused on demonstrating practical skills in
+real, publicly available clinical dataset. This is a data-analysis
+portfolio project focused on demonstrating practical skills in
 **Pandas, NumPy, Matplotlib, and Seaborn** — not on building a predictive
 model.
 
@@ -195,4 +195,4 @@ The notebook is self-contained: it loads `data/raw/dataset.csv`, regenerates
 
 ## Author
 
-Built as a first-year AIML / data-analysis portfolio project.
+Built by Mayank Patel as part of the Thiranex virtual internship.
