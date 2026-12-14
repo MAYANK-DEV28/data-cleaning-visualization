@@ -157,7 +157,7 @@ data-cleaning-visualization/
 ## How to Run
 
 ```bash
-git clone <your-fork-url>
+git clone https://github.com/MAYANK-DEV28/data-cleaning-visualization.git
 cd data-cleaning-visualization
 python -m venv venv && source venv/bin/activate   # optional but recommended
 pip install -r requirements.txt
