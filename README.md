@@ -6,9 +6,6 @@ portfolio project focused on demonstrating practical skills in
 **Pandas, NumPy, Matplotlib, and Seaborn** — not on building a predictive
 model.
 
-> **Internship project** — completed as part of the **Virtual Internship at [Thiranex](https://www.thiranex.in/)**.  
-> **Task 1 of 4 — Data Cleaning & Visualization:** Work on a raw dataset to clean, process, and visualize insights: handle missing values, outliers and duplicates, and present the findings as visual reports.
-
 ## Overview
 
 Given a real dataset of 569 breast tumor diagnostic measurements, this
@@ -195,4 +192,4 @@ The notebook is self-contained: it loads `data/raw/dataset.csv`, regenerates
 
 ## Author
 
-Built by Mayank Patel as part of the Thiranex virtual internship.
+Mayank Patel
