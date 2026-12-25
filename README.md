@@ -193,3 +193,7 @@ The notebook is self-contained: it loads `data/raw/dataset.csv`, regenerates
 ## Author
 
 Mayank Patel
+
+## License
+
+Code: [MIT License](LICENSE). The dataset keeps its own terms, see the Dataset section.
